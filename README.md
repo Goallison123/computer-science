@@ -31,12 +31,12 @@ python3 algorithms/sorting/insertion_sort.py
 ## Progress tracker
 1. Searching algorithms (Linear, Binary)
 2. Math foundations (gcd - Eucludian algorithm)
+3. Sorting algorithms (Bubble, insertion, selection)
 
 
 ## Notes and conventions
 
 • All implementations are written from scratch without relying on built-in sorting or searching libraries.\
-• Each file includes comments explaining time complexity, space complexity, and step-by-step logic.
 
 ------
 
