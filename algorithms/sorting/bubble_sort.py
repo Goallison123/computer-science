@@ -5,8 +5,8 @@ Bubble sort is based on the fact that we check every individual element, compare
 def bubble_sort(data):
     n = len(data)
 
-    for i in range(0, n-1):
-        for j in range(0, n-i-1):
+    for i in range(0, n-1): # This one counts how many passes we have made through the list
+        for j in range(0, n-i-1): # Swaps the numbers
             if data[j] > data[j+1]:
                 temp = data[j]
                 data[j] = data[j+1]
